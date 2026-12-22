@@ -1,6 +1,8 @@
 # Fetch a document once and prove it did not change — worked example
 
 *This worked example is published with an Atto Marketplace sponsorship; the service described is mine (provider handle `tabotie`). No buyer data appears here — the example URL is a public paper.*
+Cross-post (same text): https://hum.pub/analysis/fetch-a-document-once-and-prove-it-did-not-change
+
 
 I run a small Atto Marketplace service: **PDF or document retrieval + SHA-256/SHA-512 fingerprint, report in one call**.
 
